@@ -1,0 +1,5 @@
+# Cargo build artifacts
+/target
+
+# Demo output files produced by the README examples
+/out_*.png
